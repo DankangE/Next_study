@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { Layout, Menu, theme } from "antd";
-import { RootMenuList, RootSiderMenuList } from "./Menu";
+import { RootMenuList } from "./Menu";
 import Title from "antd/es/typography/Title";
 import Footer from "./footer";
 
