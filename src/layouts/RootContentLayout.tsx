@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { Layout, Menu, theme } from "antd";
-import { RootMenuList, RootSiderMenuList } from "./Menu";
+import { RootMenuList } from "./Menu";
 import Title from "antd/es/typography/Title";
 import Footer from "./footer";
 
@@ -52,22 +52,6 @@ export default function RootContentLayout({
         />
       </Layout.Header>
       <Layout>
-        <Layout.Sider
-          width={200}
-          style={{
-            background: colorBgContainer,
-            height: "auto",
-            overflow: "auto",
-          }}
-        >
-          <Menu
-            mode="inline"
-            defaultSelectedKeys={["1"]}
-            defaultOpenKeys={["sub1"]}
-            style={{ height: "100%", borderRight: 0 }}
-            items={RootSiderMenuList}
-          />
-        </Layout.Sider>
         <Layout
           style={{
             padding: "0 24px 24px",
